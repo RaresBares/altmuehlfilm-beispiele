@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloud – einfach erklärt | Was ist die Cloud, Modelle, Sicherheit</title>
+<meta name="description" content="Die Cloud einfach erklärt: Was dahintersteckt, welche Service-Modelle es gibt, Vorteile, Sicherheit und eine Checkliste vor dem Umzug.">
+<style>
+  :root { --bg:#0f2e27; --bg2:#143D33; --card:#1a4438; --cream:#FAF6EE; --amber:#E39A2D; --mint:#bfe3d5; --muted:#a9c4b9; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--cream); line-height: 1.65; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  nav { display:flex; gap:18px; padding: 20px 0; flex-wrap:wrap; font-size:.95rem; }
+  nav a { text-decoration:none; color: var(--mint); font-weight:600; }
+  nav a:hover { color: var(--amber); }
+  .hero { display:grid; grid-template-columns: 1.1fr .9fr; gap: 32px; align-items:center; padding: 24px 0 56px; }
+  .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:.76rem; color: var(--amber); font-weight:800; margin:0 0 10px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.3rem, 5.6vw, 3.7rem); line-height:1.08; margin:0 0 18px; }
+  h1 em { font-style:italic; color: var(--amber); }
+  .lead { font-size:1.12rem; color: var(--muted); margin:0 0 24px; }
+  .hero-art { background: var(--bg2); border-radius: 28px; padding: 26px; display:flex; justify-content:center; }
+  .hero-art svg { width: 100%; max-width: 300px; height:auto; }
+  section { padding: 46px 0; }
+  section.alt { background: var(--bg2); }
+  h2 { font-family: Georgia, serif; font-size: clamp(1.7rem, 3.6vw, 2.3rem); margin:0 0 8px; }
+  .sub { color: var(--muted); margin:0 0 26px; max-width: 640px; }
+  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .card { background: var(--card); border-radius: 18px; padding: 22px 24px; border:1px solid rgba(191,227,213,.12); }
+  .card .num { font-family: Georgia, serif; font-size: 1.5rem; color: var(--amber); font-weight:700; display:block; margin-bottom: 4px; }
+  .card h3 { margin:0 0 6px; font-size: 1.1rem; }
+  .card p { margin:0; color: var(--muted); font-size:.96rem; }
+  ul.check { list-style:none; padding:0; margin:0; display:grid; gap: 12px; }
+  ul.check li { display:flex; gap:12px; align-items:flex-start; background: var(--card); border-radius: 14px; padding: 14px 18px; border:1px solid rgba(191,227,213,.12); }
+  ul.check svg { flex:none; width: 22px; height: 22px; margin-top: 2px; color: var(--amber); }
+  .stats { display:grid; grid-template-columns: repeat(auto-fit, minmax(160px,1fr)); gap: 16px; margin-top: 8px; }
+  .stat { background: var(--bg2); border-radius: 18px; padding: 20px; text-align:center; }
+  .stat b { display:block; font-family: Georgia, serif; font-size: 2rem; color: var(--amber); line-height:1.1; }
+  .stat span { color: var(--muted); font-size:.9rem; }
+  .cta { background: var(--amber); color: #2b2019; border-radius: 26px; padding: 32px 30px; margin: 36px 0 56px; }
+  .cta h2 { margin-bottom: 8px; }
+  .cta p { margin:0; }
+  footer { border-top:1px solid rgba(191,227,213,.16); padding: 22px 0 40px; color: var(--muted); font-size:.9rem; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  footer a { font-weight:700; color: var(--cream); }
+  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Hauptnavigation">
+    <a href="../">← Beispielseiten</a>
+    <a href="#was">Was ist die Cloud?</a>
+    <a href="#modelle">Modelle</a>
+    <a href="#vorteile">Vorteile</a>
+    <a href="#sicherheit">Sicherheit</a>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Technik einfach erklärt</p>
+      <h1>Die Cloud.<br><em>Einfach erklärt.</em></h1>
+      <p class="lead">Speicher, Programme und ganze Server aus dem Internet – statt auf dem eigenen Rechner. Was dahintersteckt und worauf es ankommt.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 320 260">
+        <path d="M82 196a48 48 0 0 1 10-95 66 66 0 0 1 126 18 42 42 0 0 1-10 77Z" fill="#FAF6EE"/>
+        <path d="M112 196a36 36 0 0 0 0-56M160 196a52 52 0 0 0 0-80M208 196a36 36 0 0 1 0-56" stroke="#E39A2D" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <circle cx="84" cy="226" r="10" fill="#2a6a57"/>
+        <circle cx="132" cy="226" r="10" fill="#2a6a57"/>
+        <circle cx="180" cy="226" r="10" fill="#2a6a57"/>
+        <circle cx="228" cy="226" r="10" fill="#2a6a57"/>
+      </svg>
+    </div>
+  </header>
+</div>
+
+<section class="alt" id="was">
+  <div class="wrap">
+    <h2>Was ist die Cloud überhaupt?</h2>
+    <p class="sub">Statt Dateien auf der eigenen Festplatte zu speichern, liegen sie auf Servern in großen Rechenzentren – und werden über das Internet abgerufen. Man muss nichts installieren, nichts reparieren und kann von überall darauf zugreifen.</p>
+    <div class="cards">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>Speicher</h3>
+        <p>Fotos, Dokumente und Backups liegen sicher im Netz und sind auf jedem Gerät verfügbar.</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>Rechenleistung</h3>
+        <p>Anwendungen laufen auf Servern, die sich bei Bedarf in Sekunden vergrößern oder verkleinern lassen.</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>Dienste</h3>
+        <p>E-Mail, Kalender, Videokonferenzen oder ganze Firmensoftware – alles direkt im Browser nutzbar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="modelle">
+  <div class="wrap">
+    <h2>Die drei Service-Modelle</h2>
+    <p class="sub">Cloud-Dienste werden nach dem Grad der Eigenverantwortung unterschieden:</p>
+    <div class="cards">
+      <article class="card">
+        <span class="num">IaaS</span>
+        <h3>Infrastructure as a Service</h3>
+        <p>Man mietet Server, Speicher und Netze – die Wartung der Hardware übernimmt der Anbieter. Alles andere gestaltet man selbst.</p>
+      </article>
+      <article class="card">
+        <span class="num">PaaS</span>
+        <h3>Platform as a Service</h3>
+        <p>Die Laufzeitumgebung ist fertig: Entwickler laden nur ihren Code hoch, um Betriebssystem und Server kümmert sich der Dienst.</p>
+      </article>
+      <article class="card">
+        <span class="num">SaaS</span>
+        <h3>Software as a Service</h3>
+        <p>Fertige Anwendungen wie E-Mail- oder Büroprogramme, die monatlich bezahlt und einfach im Browser genutzt werden.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="vorteile">
+  <div class="wrap">
+    <h2>Warum die Cloud?</h2>
+    <p class="sub">Die wichtigsten Vorteile auf einen Blick:</p>
+    <ul class="check">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><div><strong>Skalierbar:</strong> Mehr Plätze oder Leistung mit ein paar Klicks – ohne neue Hardware.</div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><div><strong>Von überall erreichbar:</strong> Laptop, Handy oder Tablet – überall derselbe Stand.</div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><div><strong>Hochverfügbar:</strong> Rechenzentren sind mehrfach gesichert und rund um die Uhr erreichbar.</div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><div><strong>Kosten nach Bedarf:</strong> Man bezahlt, was man nutzt – große Investitionen in eigene Server entfallen.</div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg><div><strong>Schnell startklar:</strong> Neue Programme sind in Minuten statt in Wochen eingerichtet.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="sicherheit">
+  <div class="wrap">
+    <h2>Sicherheit in der Cloud</h2>
+    <p class="sub">Die Cloud ist nicht automatisch sicher – aber mit den richtigen Einstellungen sehr gut abzusichern:</p>
+    <div class="cards">
+      <article class="card">
+        <span class="num">🔐</span>
+        <h3>Verschlüsselung</h3>
+        <p>Daten bei der Übertragung und auf dem Speicher verschlüsseln – so bleiben sie auch bei Verlust geschützt.</p>
+      </article>
+      <article class="card">
+        <span class="num">👤</span>
+        <h3>Zugriffe regeln</h3>
+        <p>Nur wer etwas braucht, bekommt Rechte. Zwei-Faktor-Anmeldung einschalten und Altskonten löschen.</p>
+      </article>
+      <article class="card">
+        <span class="num">💾</span>
+        <h3>Backups prüfen</h3>
+        <p>Regelmäßige Sicherungen anlegen und das Wiederherstellen einmal testen – nicht nur hoffen.</p>
+      </article>
+      <article class="card">
+        <span class="num">🇪🇺</span>
+        <h3>Standort &amp; DSGVO</h3>
+        <p>Darauf achten, wo die Daten liegen und ob der Anbieter die DSGVO einhält – gerade bei personenbezogenen Daten.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Cloud in Zahlen</h2>
+    <p class="sub">Grobe Orientierung für den Einstieg:</p>
+    <div class="stats">
+      <div class="stat"><b>99,9 %</b><span>typische Verfügbarkeit</span></div>
+      <div class="stat"><b>Minuten</b><span>bis zum Start statt Wochen</span></div>
+      <div class="stat"><b>0 €</b><span>Hardware-Investition nötig</span></div>
+      <div class="stat"><b>3</b><span>Service-Modelle: IaaS, PaaS, SaaS</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="cta" style="margin-top:48px">
+    <h2>In drei Sätzen</h2>
+    <p>Die Cloud liefert Speicher und Rechenleistung über das Internet. Man bezahlt nach Bedarf und spart sich eigene Technik. Wichtig sind Verschlüsselung, klare Zugriffsrechte und regelmäßige Backups.</p>
+  </section>
+
+  <footer>
+    <span>Beispielseite von Altmühlfilm</span>
+    <a href="../">← Alle Beispielseiten</a>
+  </footer>
+</div>
+</body>
+</html>
